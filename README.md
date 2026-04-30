@@ -34,17 +34,12 @@ The system consists of two specialized neural networks that converge into a fina
 │   ├── raw/                  # Source RAVDESS folders
 │   └── processed/            # Synchronized .npy and .jpg files
 └── requirements.txt          # Environment dependencies
+```
 
-🛠️ Installation & Usage
-
-
+##🛠️ Installation & Usage
 Environment: pip install -r requirements.txt
-
 Run Live Demo: python -m scripts.realtime_demo
 
-🔮 Future Scope
-Integration with VR: Deploying the model within Virtual Reality environments to create adaptive educational tools.
-
+##🔮 Future Scope
 LSTM Integration: Moving from MFCC mean-pooling to LSTMs for temporal audio analysis.
-
 Stress Dashboard: Developing a Streamlit-based analytics dashboard for long-term stress tracking.
