@@ -1,0 +1,10 @@
+# Ignore datasets and heavy files
+data/raw/
+data/processed/*.npy
+data/processed/face_crops/
+*.pth
+
+# Python environment
+venv/
+__pycache__/
+.DS_Store
